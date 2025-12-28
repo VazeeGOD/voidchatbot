@@ -1,0 +1,14 @@
+{
+  "name": "voidchatbot",
+  "version": "1.0.0",
+  "description": "Anonymous Chat Telegram Bot with media support and typing indicator",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Vazee",
+  "license": "MIT",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.61.0"
+  }
+}
